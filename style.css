@@ -1,0 +1,19 @@
+* {
+  color: gray;
+  background-color: lightgray;
+}
+
+#main-title {
+  color: darkred;
+  background-color: mistyrose;
+}
+
+.nav-link {
+  color: forestgreen;
+  background-color: lightyellow;
+}
+
+.color-box {
+    color: gold;
+    background-color: lemonchiffon;
+}
